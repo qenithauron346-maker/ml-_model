@@ -1,0 +1,7 @@
+python-chess
+numpy
+pandas
+scikit-learn
+matplotlib
+notebook
+Flask
